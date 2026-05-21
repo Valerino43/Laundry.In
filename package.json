@@ -1,0 +1,20 @@
+{
+  "name": "laundry-in",
+  "version": "1.0.0",
+  "description": "Responsive Landing Page for Laundry.In",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y vite",
+    "start": "npx -y vite",
+    "serve": "npx -y serve ."
+  },
+  "keywords": [
+    "laundry",
+    "landing-page",
+    "html",
+    "css",
+    "js"
+  ],
+  "author": "Laundry.In",
+  "license": "ISC"
+}

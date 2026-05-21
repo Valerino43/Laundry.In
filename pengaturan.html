@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan - Laundry.In</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-body">
+        <aside class="sidebar">
+        <div class="sidebar-logo">
+            <a href="index.html">Laundry<span>.In</span></a>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan & Pesanan</a></li>
+            <li><a href="pembayaran.html">Pembayaran &<br>Riwayat</a></li>
+            <li><a href="pengaturan.html" class="active">Pengaturan</a></li>
+        </ul>
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Log out</a>
+        </div>
+    </aside>
+        <main class="main-content">
+                <header class="dashboard-header">
+            <h2>Pengaturan</h2>
+            <div class="header-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <div class="user-profile">
+                    <span class="user-name">Nara</span>
+                    <div class="user-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="pengaturan-layout">
+                        <div class="settings-card">
+                <h3 class="settings-title">Profil Saya</h3>
+                <form class="profile-form">
+                    <div class="form-group-settings">
+                        <label>Nama Lengkap</label>
+                        <input type="text" value="Nara" readonly>
+                    </div>
+                    <div class="form-group-settings">
+                        <label>Email</label>
+                        <input type="email" value="Nara08754@gmail.com" readonly>
+                    </div>
+                    <div class="form-group-settings">
+                        <label>No.HP</label>
+                        <input type="text" value="0812-3456-7890" readonly>
+                    </div>
+                    <div class="form-group-settings password-group">
+                        <label>Password</label>
+                        <div class="password-input-wrapper">
+                            <input type="password" value="............" readonly>
+                            <span class="ubah-text">Ubah</span>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-pesan btn-ubah-profil">Ubah Profil</button>
+                </form>
+            </div>
+                        <div class="settings-card">
+                <h3 class="settings-title">Lainnya</h3>
+                <div class="settings-list">
+                    <a href="#" class="settings-item">Notifikasi</a>
+                    <a href="#" class="settings-item">Alamat</a>
+                    <a href="#" class="settings-item">Cara Pemesanan</a>
+                    <a href="#" class="settings-item">Kontak</a>
+                    <a href="#" class="settings-item">Syarat & Ketentuan</a>
+                </div>
+                <div class="settings-illustration">
+                    <span class="settings-logo">Laundry<span>.In</span></span>
+                    <svg viewBox="0 0 140 170" class="settings-svg">
+                        <defs>
+                            <linearGradient id="washerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#ffffff" />
+                                <stop offset="100%" stop-color="#dbeafe" />
+                            </linearGradient>
+                        </defs>
+                                                <rect x="20" y="30" width="100" height="120" rx="12" fill="url(#washerGrad)" stroke="#3b82f6" stroke-width="2" />
+                        <rect x="20" y="30" width="100" height="25" rx="3" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+                                                <circle cx="95" cy="42" r="4" fill="#3b82f6" />
+                        <circle cx="106" cy="42" r="2.5" fill="#10b981" />
+                        <circle cx="85" cy="42" r="2.5" fill="#f43f5e" />
+                                                <circle cx="70" cy="90" r="32" fill="#eff6ff" stroke="#3b82f6" stroke-width="3" />
+                        <circle cx="70" cy="90" r="24" fill="#93c5fd" stroke="#2563eb" stroke-width="1.5" opacity="0.8" />
+                                                <path d="M52 90c0 8 6 12 14 12s10-3 18-3 10 6 10 0-6-12-20-12-22 3-22 3z" fill="#ff758c" opacity="0.8" />
+                        <path d="M57 97c1-4 6-6 10-6s8 3 8 6-4 6-8 6-10-2-10-6z" fill="#fff" opacity="0.6" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

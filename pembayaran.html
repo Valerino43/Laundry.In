@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran & Riwayat - Laundry.In</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-body">
+        <aside class="sidebar">
+        <div class="sidebar-logo">
+            <a href="index.html">Laundry<span>.In</span></a>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="layanan.html">Layanan & Pesanan</a></li>
+            <li><a href="pembayaran.html" class="active">Pembayaran &<br>Riwayat</a></li>
+            <li><a href="pengaturan.html">Pengaturan</a></li>
+        </ul>
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Log out</a>
+        </div>
+    </aside>
+        <main class="main-content">
+                <header class="dashboard-header">
+            <h2>Pembayaran & Riwayat</h2>
+            <div class="header-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <div class="user-profile">
+                    <span class="user-name">Nara</span>
+                    <div class="user-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="pembayaran-riwayat-layout">
+                        <div class="layout-column">
+                <h3 class="column-title">Pembayaran</h3>
+                <div class="payment-card">
+                    <div class="payment-header">
+                        <div class="wallet-icon">
+                            <svg viewBox="0 0 45 35" fill="none">
+                                <rect width="45" height="35" rx="6" fill="#eb3c7d" />
+                                <circle cx="36" cy="17.5" r="3" fill="#ffffff" />
+                                <path d="M0 10 C15 10, 20 5, 25 0 L0 0 Z" fill="#ffffff" opacity="0.15" />
+                                <path d="M45 25 C30 25, 25 30, 20 35 L45 35 Z" fill="#ffffff" opacity="0.15" />
+                            </svg>
+                        </div>
+                        <span class="invoice-number">INV-2330</span>
+                    </div>
+                    <div class="total-tagihan">
+                        <p>Total Tagihan</p>
+                        <h2>Rp20.000</h2>
+                    </div>
+                    <div class="payment-method-section">
+                        <p>Metode Pembayaran</p>
+                        <div class="method-list">
+                            <label class="method-item">
+                                <span>Transfer Bank</span>
+                                <input type="radio" name="payment" checked>
+                            </label>
+                            <label class="method-item">
+                                <span>QRis</span>
+                                <input type="radio" name="payment">
+                            </label>
+                            <label class="method-item">
+                                <span>COD (Bayar di tempat)</span>
+                                <input type="radio" name="payment">
+                            </label>
+                        </div>
+                        <p class="selected-method">Transfer Bank</p>
+                    </div>
+                    <div class="payment-actions">
+                        <button class="btn-pesan btn-bayar">Bayar Sekarang</button>
+                        <button class="btn-outline">Lihat Detail Pesanan</button>
+                    </div>
+                </div>
+            </div>
+                        <div class="layout-column">
+                <h3 class="column-title">Riwayat Pesanan</h3>
+                <div class="history-card-container">
+                                        <div class="history-item">
+                        <div class="history-icon">
+                            <svg viewBox="0 0 100 100" fill="#eb3c7d">
+                                                                <path d="M15 45 L5 90 A5 5 0 0 0 10 95 L90 95 A5 5 0 0 0 95 90 L85 45 Z" />
+                                <path d="M5 45 L95 45 L90 35 L10 35 Z" />
+                                                                <path d="M50 15 L30 35 L35 40 L50 25 L65 40 L70 35 Z" />
+                                                                <rect x="35" y="60" width="4" height="20" fill="#fff" />
+                                <rect x="48" y="60" width="4" height="20" fill="#fff" />
+                                <rect x="61" y="60" width="4" height="20" fill="#fff" />
+                            </svg>
+                        </div>
+                        <div class="history-details">
+                            <div class="history-top">
+                                <span class="history-inv">INV-2330</span>
+                                <span class="status-proses">Proses</span>
+                            </div>
+                            <p>5 Biji - Express</p>
+                            <div class="history-bottom">
+                                <span class="history-date">24 Juli 2026</span>
+                                <span class="history-price">Rp20.000</span>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="history-item">
+                        <div class="history-icon">
+                            <svg viewBox="0 0 100 100" fill="#eb3c7d">
+                                <path d="M15 45 L5 90 A5 5 0 0 0 10 95 L90 95 A5 5 0 0 0 95 90 L85 45 Z" />
+                                <path d="M5 45 L95 45 L90 35 L10 35 Z" />
+                                <path d="M50 15 L30 35 L35 40 L50 25 L65 40 L70 35 Z" />
+                                <rect x="35" y="60" width="4" height="20" fill="#fff" />
+                                <rect x="48" y="60" width="4" height="20" fill="#fff" />
+                                <rect x="61" y="60" width="4" height="20" fill="#fff" />
+                            </svg>
+                        </div>
+                        <div class="history-details">
+                            <div class="history-top">
+                                <span class="history-inv">KTS-5402</span>
+                                <span class="status-selesai">Selesai</span>
+                            </div>
+                            <p>1 Kg- Express</p>
+                            <div class="history-bottom">
+                                <span class="history-date">20 Juli 2026</span>
+                                <span class="history-price">Rp10.000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-outline btn-semua">Lihat Semua Riwayat</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

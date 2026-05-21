@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan & Pesanan - Laundry.In</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dashboard-body">
+        <aside class="sidebar">
+        <div class="sidebar-logo">
+            <a href="index.html">Laundry<span>.In</span></a>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="layanan.html" class="active">Layanan & Pesanan</a></li>
+            <li><a href="pembayaran.html">Pembayaran &<br>Riwayat</a></li>
+            <li><a href="pengaturan.html">Pengaturan</a></li>
+        </ul>
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">Log out</a>
+        </div>
+    </aside>
+        <main class="main-content">
+                <header class="dashboard-header">
+            <h2>Layanan & Pesanan</h2>
+            <div class="header-actions">
+                <button class="search-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <div class="user-profile">
+                    <span class="user-name">Nara</span>
+                    <div class="user-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="content-title">
+            <h3>Layanan Kami</h3>
+        </div>
+        <section class="services-grid">
+                        <div class="service-card">
+                <h4>Cuci Kiloan</h4>
+                <p>Mulai Rp5.000/kg</p>
+                <input type="text" placeholder="Masukkan berat" class="service-input">
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card">
+                <h4>Cuci Satuan</h4>
+                <p>Mulai Rp3.000/biji</p>
+                <input type="text" placeholder="Masukkan Jumlah" class="service-input">
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card">
+                <h4>Express</h4>
+                <p>Harga Rp5.000/3jam</p>
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card">
+                <h4>Antar Jemput</h4>
+                <p>Mulai Rp2.000/KM</p>
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card">
+                <h4>Sepatu</h4>
+                <p>Harga Rp25.000</p>
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card">
+                <h4>Cuci Karpet</h4>
+                <p>Harga Rp20.000</p>
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card">
+                <h4>Datang</h4>
+                <p>Gratis Ongkir</p>
+                <button class="btn-pesan">Pesan</button>
+            </div>
+                        <div class="service-card service-card-wide">
+                <div class="order-header">
+                    <h4>Pesanan Terbaru</h4>
+                    <span class="invoice-num">INV-2330</span>
+                </div>
+                <div class="order-details-box">
+                    <p class="order-desc">Cuci Satuan - 5 biji - Express</p>
+                    <div class="order-total">
+                        <span>Total</span>
+                        <span class="price">Rp20.000</span>
+                    </div>
+                    <button class="btn-pesan btn-bayar">Bayar Sekarang</button>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
